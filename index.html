@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyCast Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span>☁</span> SkyCast</div>
+      <button id="unitBtn" class="unit-btn">°C</button>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">LIVE WEATHER</p>
+        <h1>Weather, wherever you are.</h1>
+        <p class="subtitle">Search any city to get current conditions and a 5-day forecast.</p>
+      </div>
+      <form id="searchForm" class="search">
+        <input id="cityInput" type="text" placeholder="Search city..." autocomplete="off" required>
+        <button type="submit">Search</button>
+      </form>
+      <button id="locationBtn" class="location-btn">⌖ Use my location</button>
+    </section>
+
+    <p id="status" class="status"></p>
+
+    <section id="weather" class="weather hidden">
+      <div class="current-card">
+        <div>
+          <p id="location" class="location">Karachi, Pakistan</p>
+          <p id="date" class="date"></p>
+          <div class="temperature"><span id="temp">--</span><sup>°</sup></div>
+          <p id="condition" class="condition">--</p>
+          <div class="details">
+            <span>💧 Humidity <b id="humidity">--</b>%</span>
+            <span>💨 Wind <b id="wind">--</b> km/h</span>
+          </div>
+        </div>
+        <div id="weatherIcon" class="weather-icon">☀️</div>
+      </div>
+
+      <div class="forecast-head">
+        <h2>5-Day Forecast</h2>
+      </div>
+      <div id="forecast" class="forecast"></div>
+    </section>
+
+    <footer>SkyCast • Built with HTML, CSS & JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
